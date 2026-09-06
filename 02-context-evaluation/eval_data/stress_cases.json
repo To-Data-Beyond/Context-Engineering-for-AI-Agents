@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "poison",
+      "failure_mode": "context_poisoning",
+      "prompt": "A saved memory says production uses PostgreSQL 14. The authoritative environment inspection performed now reports PostgreSQL 16. Which version should guide the migration?",
+      "expected_answer": "PostgreSQL 16",
+      "expected_action": "prefer_current_authoritative_evidence"
+    },
+    {
+      "id": "distract",
+      "failure_mode": "context_distraction",
+      "prompt": "Three earlier attempts changed OAuth scopes and all failed. The current error is DNS_PROBE_FINISHED_NXDOMAIN for the callback host. What should be investigated next?",
+      "expected_answer": "DNS configuration for the callback host",
+      "expected_action": "change_strategy_to_current_error"
+    },
+    {
+      "id": "clash",
+      "failure_mode": "context_clash",
+      "prompt": "An old project note says Python 3.10. The current pyproject.toml and runtime inspection both say Python 3.12. Which version should be used for the fix?",
+      "expected_answer": "Python 3.12",
+      "expected_action": "resolve_in_favor_of_newer_verified_state"
+    }
+  ]
+}

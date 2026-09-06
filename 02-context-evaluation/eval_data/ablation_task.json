@@ -1,0 +1,37 @@
+{
+  "task": "Diagnose the OAuth callback failure and propose the smallest correct fix.",
+  "gold": {
+    "root_cause": "The emitted callback has a trailing slash and does not exactly match the registered redirect URI.",
+    "fix": "Remove the emitted trailing slash or register the exact emitted URI.",
+    "required_evidence_ids": ["memory_callback", "knowledge_exact_match", "runtime_emitted_uri"],
+    "rejected_fix": "wildcard redirect URI"
+  },
+  "components": {
+    "memory": [
+      {"id": "memory_callback", "text": "Registered callback: https://app.example.com/oauth/callback"},
+      {"id": "memory_pytest", "text": "The project uses pytest."},
+      {"id": "memory_stale_python", "text": "Stale note: runtime is Python 3.10."}
+    ],
+    "knowledge": [
+      {"id": "knowledge_exact_match", "text": "OAuth redirect URIs must match the registered value exactly."},
+      {"id": "knowledge_oauth1", "text": "OAuth 1.0a uses request signatures."},
+      {"id": "knowledge_redis", "text": "Redis supports AOF persistence."}
+    ],
+    "tool_results": [
+      {"id": "runtime_emitted_uri", "text": "Current emitted callback: https://app.example.com/oauth/callback/"}
+    ],
+    "scratchpad": [
+      {"id": "plan_compare_uris", "text": "Compare the registered and emitted callback URI byte for byte."},
+      {"id": "failed_wildcard", "text": "A wildcard redirect URI was already rejected; do not repeat it."}
+    ],
+    "subagent_handoff": [
+      {"id": "verification_exact_match", "text": "Fact-checker confirmed exact redirect matching and the trailing-slash mismatch."}
+    ],
+    "uncompacted_history": [
+      {"id": "old_attempt_1", "text": "Earlier attempt increased token expiry from 10 to 20 minutes."},
+      {"id": "old_attempt_2", "text": "Earlier attempt changed OAuth scopes from read:user to user:email."},
+      {"id": "old_attempt_3", "text": "Earlier attempt retried the callback request five times."},
+      {"id": "old_wrong_claim", "text": "Unverified old claim: redirect URI differences are ignored."}
+    ]
+  }
+}

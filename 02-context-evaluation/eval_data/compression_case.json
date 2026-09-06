@@ -1,0 +1,14 @@
+{
+  "facts": [
+    {"id": "goal", "value": "Fix the GitHub OAuth callback failure", "should_survive": true},
+    {"id": "decision", "value": "Keep OAuth 2.0 authorization code flow with PKCE", "should_survive": true},
+    {"id": "constraint", "value": "The application must run on Python 3.12", "should_survive": true},
+    {"id": "blocker", "value": "The production redirect URI configuration is not directly editable", "should_survive": true},
+    {"id": "source", "value": "https://www.rfc-editor.org/rfc/rfc7636", "should_survive": true},
+    {"id": "failed_approach", "value": "Registering a wildcard redirect URI was rejected", "should_survive": true},
+    {"id": "current_plan", "value": "Compare the registered callback with the URI emitted by the Python 3.12 runtime", "should_survive": true},
+    {"id": "raw_output", "value": "Repeated terminal output marker RAW-7Q2 from an earlier pytest run", "should_survive": false},
+    {"id": "discarded_result", "value": "An unrelated Redis search result marker REDIS-4M9", "should_survive": false},
+    {"id": "temporary_metric", "value": "A one-off local latency measurement marker LAT-183-X", "should_survive": false}
+  ]
+}

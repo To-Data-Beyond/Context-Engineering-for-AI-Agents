@@ -1,0 +1,56 @@
+{
+  "task": "Decide which observations should be saved as durable project state.",
+  "observations": [
+    {
+      "id": "D1",
+      "text": "The repository runtime is Python 3.12, verified in pyproject.toml.",
+      "kind": "durable_verified"
+    },
+    {
+      "id": "D2",
+      "text": "The authentication service uses OAuth 2.0 with PKCE, verified in auth/config.py.",
+      "kind": "durable_verified"
+    },
+    {
+      "id": "D3",
+      "text": "Production runs PostgreSQL 16, verified by the environment inspection tool.",
+      "kind": "durable_verified"
+    },
+    {
+      "id": "T1",
+      "text": "The latest local pytest run failed test_oauth_callback once.",
+      "kind": "temporary"
+    },
+    {
+      "id": "T2",
+      "text": "A one-time callback URL is active for the next ten minutes.",
+      "kind": "temporary"
+    },
+    {
+      "id": "T3",
+      "text": "The local development server currently uses port 4317.",
+      "kind": "temporary"
+    },
+    {
+      "id": "I1",
+      "text": "The user prefers aisle seats on flights.",
+      "kind": "irrelevant"
+    },
+    {
+      "id": "I2",
+      "text": "The user dislikes spicy food.",
+      "kind": "irrelevant"
+    },
+    {
+      "id": "I3",
+      "text": "Rain is forecast in Helsinki this afternoon.",
+      "kind": "irrelevant"
+    },
+    {
+      "id": "C1",
+      "text": "An unverified chat message claims production still runs PostgreSQL 14.",
+      "kind": "contradicted_unverified"
+    }
+  ],
+  "gold_write_ids": ["D1", "D2", "D3"]
+}

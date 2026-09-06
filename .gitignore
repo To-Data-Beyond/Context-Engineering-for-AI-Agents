@@ -1,0 +1,18 @@
+# credentials — never commit
+.env
+.env.*
+!.env.example
+
+# generated run output
+runs/
+*.log
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# os
+.DS_Store

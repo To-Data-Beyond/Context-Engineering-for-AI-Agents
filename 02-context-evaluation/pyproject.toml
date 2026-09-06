@@ -1,0 +1,16 @@
+[project]
+name = "context-engineering-evaluation"
+version = "0.1.0"
+description = "Context-specific evaluation suite for a Claude Agent SDK research agent"
+requires-python = ">=3.10"
+dependencies = [
+  "claude-agent-sdk==0.2.139",
+]
+
+[project.scripts]
+research-agent = "research_agent.cli:main"
+context-eval = "context_eval.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"

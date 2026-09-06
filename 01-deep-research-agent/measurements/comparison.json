@@ -1,0 +1,890 @@
+{
+  "question": "Compare the main approaches for long-term memory in production AI agents and explain their trade-offs.",
+  "model_option": "sonnet",
+  "repetitions_per_mode": 3,
+  "naive": {
+    "runs": 3,
+    "successes": 3,
+    "artifact_successes": 3,
+    "sdk_successes": 3,
+    "result_subtypes": {
+      "success": 3
+    },
+    "mean_total_step_input_tokens": 43289,
+    "mean_total_tree_input_tokens": 102210,
+    "mean_peak_step_input_tokens": 17184.333333333332,
+    "mean_final_context_tokens": 17184.333333333332,
+    "mean_tool_result_characters": 28571.666666666668,
+    "mean_lead_tool_result_characters": 28571.666666666668,
+    "mean_final_tool_call_tokens": 341.3333333333333,
+    "mean_final_tool_result_tokens": 7351,
+    "mean_distinct_mcp_tools_called": 2.3333333333333335,
+    "mean_compactions": 0,
+    "mean_subagents_spawned": 0,
+    "mean_tool_calls": 6,
+    "mean_lead_tool_calls": 6,
+    "mean_query_results": 1,
+    "mean_completion_retries": 0,
+    "mean_citation_count": 10.333333333333334,
+    "mean_estimated_cost_usd": 0.6626585833333333,
+    "total_estimated_cost_usd": 1.98797575,
+    "max_peak_step_input_tokens": 18837,
+    "max_final_context_tokens": 18837
+  },
+  "engineered": {
+    "runs": 3,
+    "successes": 3,
+    "artifact_successes": 3,
+    "sdk_successes": 1,
+    "result_subtypes": {
+      "error_max_budget_usd": 2,
+      "success": 1
+    },
+    "mean_total_step_input_tokens": 265013,
+    "mean_total_tree_input_tokens": 737035.6666666666,
+    "mean_peak_step_input_tokens": 32668,
+    "mean_final_context_tokens": 32668,
+    "mean_tool_result_characters": 104434.33333333333,
+    "mean_lead_tool_result_characters": 23427.666666666668,
+    "mean_final_tool_call_tokens": 8324,
+    "mean_final_tool_result_tokens": 6202,
+    "mean_distinct_mcp_tools_called": 2,
+    "mean_compactions": 0,
+    "mean_subagents_spawned": 3,
+    "mean_tool_calls": 30.333333333333332,
+    "mean_lead_tool_calls": 15.333333333333334,
+    "mean_query_results": 1.3333333333333333,
+    "mean_completion_retries": 0.3333333333333333,
+    "mean_citation_count": 9,
+    "mean_estimated_cost_usd": 3.2698585833333333,
+    "total_estimated_cost_usd": 9.80957575,
+    "max_peak_step_input_tokens": 34309,
+    "max_final_context_tokens": 34309
+  },
+  "engineered_change_percent": {
+    "mean_total_tree_input_tokens": 621.0993705769167,
+    "mean_peak_step_input_tokens": 90.10338874556282,
+    "mean_final_tool_result_tokens": -15.630526458985173,
+    "mean_lead_tool_result_characters": -18.003849967916928,
+    "mean_estimated_cost_usd": 393.4454431851093
+  },
+  "measurement_notes": [
+    "Artifact success requires a substantive report with at least two URLs.",
+    "SDK success records whether the final ResultMessage subtype was success.",
+    "Estimated cost is the SDK local estimate, not authoritative OpenRouter billing.",
+    "No run reached a compaction boundary."
+  ],
+  "raw_runs": {
+    "naive": [
+      {
+        "mode": "naive",
+        "sdk_version": "0.2.139",
+        "model": "sonnet",
+        "session_id": "661e4cd3-189c-46c5-a314-098100b4c346",
+        "result_subtype": "success",
+        "task_success": true,
+        "sdk_success": true,
+        "artifact_success": true,
+        "query_results": 1,
+        "completion_retries": 0,
+        "steps": 4,
+        "total_step_input_tokens": 48420,
+        "total_tree_input_tokens": 138182,
+        "peak_step_input_tokens": 16478,
+        "final_context_tokens": 16478,
+        "loaded_mcp_tools": 0,
+        "tool_calls": 6,
+        "lead_tool_calls": 6,
+        "tool_names": {
+          "mcp__research__load_knowledge_corpus": 1,
+          "mcp__research__search_knowledge": 1,
+          "WebSearch": 1,
+          "WebFetch": 3
+        },
+        "tool_result_characters": 26638,
+        "lead_tool_result_characters": 26638,
+        "final_tool_call_tokens": 385,
+        "final_tool_result_tokens": 6851,
+        "distinct_mcp_tools_called": 2,
+        "compactions": 0,
+        "subagents_spawned": 0,
+        "estimated_cost_usd": 0.7537429999999999,
+        "result_usage": {
+          "input_tokens": 8,
+          "cache_creation_input_tokens": 16476,
+          "cache_read_input_tokens": 31936,
+          "output_tokens": 4070,
+          "output_tokens_details": {
+            "thinking_tokens": 282
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 16476
+          },
+          "inference_geo": "",
+          "iterations": [],
+          "speed": "standard"
+        },
+        "query_result_usages": [],
+        "model_usage": {
+          "~anthropic/claude-sonnet-latest": {
+            "inputTokens": 89770,
+            "outputTokens": 7038,
+            "cacheReadInputTokens": 31936,
+            "cacheCreationInputTokens": 16476,
+            "webSearchRequests": 1,
+            "costUSD": 0.7537429999999999,
+            "contextWindow": 200000,
+            "maxOutputTokens": 32000,
+            "canonicalModel": "~anthropic/claude-sonnet-latest",
+            "provider": "firstParty"
+          }
+        },
+        "citation_count": 7,
+        "report_written": false,
+        "context_message_breakdown": {
+          "toolCallTokens": 385,
+          "toolResultTokens": 6851,
+          "attachmentTokens": 162,
+          "assistantMessageTokens": 2932,
+          "userMessageTokens": 26,
+          "redirectedContextTokens": 0,
+          "unattributedTokens": 0,
+          "toolCallsByType": [
+            {
+              "name": "WebFetch",
+              "callTokens": 254,
+              "resultTokens": 3968
+            },
+            {
+              "name": "WebSearch",
+              "callTokens": 47,
+              "resultTokens": 1268
+            },
+            {
+              "name": "mcp__research__search_knowledge",
+              "callTokens": 49,
+              "resultTokens": 831
+            },
+            {
+              "name": "mcp__research__load_knowledge_corpus",
+              "callTokens": 35,
+              "resultTokens": 784
+            }
+          ],
+          "attachmentsByType": [
+            {
+              "name": "total_tokens_reminder",
+              "tokens": 92
+            },
+            {
+              "name": "budget_usd",
+              "tokens": 70
+            }
+          ]
+        },
+        "measurement_notes": []
+      },
+      {
+        "mode": "naive",
+        "sdk_version": "0.2.139",
+        "model": "sonnet",
+        "session_id": "4fa73008-f2e4-43dd-9a06-957d05161d35",
+        "result_subtype": "success",
+        "task_success": true,
+        "sdk_success": true,
+        "artifact_success": true,
+        "query_results": 1,
+        "completion_retries": 0,
+        "steps": 4,
+        "total_step_input_tokens": 47921,
+        "total_tree_input_tokens": 110699,
+        "peak_step_input_tokens": 18837,
+        "final_context_tokens": 18837,
+        "loaded_mcp_tools": 0,
+        "tool_calls": 7,
+        "lead_tool_calls": 7,
+        "tool_names": {
+          "mcp__research__load_knowledge_corpus": 1,
+          "mcp__research__list_knowledge_sources": 1,
+          "mcp__research__search_knowledge": 1,
+          "WebSearch": 4
+        },
+        "tool_result_characters": 31958,
+        "lead_tool_result_characters": 31958,
+        "final_tool_call_tokens": 311,
+        "final_tool_result_tokens": 8253,
+        "distinct_mcp_tools_called": 3,
+        "compactions": 0,
+        "subagents_spawned": 0,
+        "estimated_cost_usd": 0.80086675,
+        "result_usage": {
+          "input_tokens": 8,
+          "cache_creation_input_tokens": 15327,
+          "cache_read_input_tokens": 32586,
+          "output_tokens": 5457,
+          "output_tokens_details": {
+            "thinking_tokens": 273
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 15327
+          },
+          "inference_geo": "",
+          "iterations": [],
+          "speed": "standard"
+        },
+        "query_result_usages": [],
+        "model_usage": {
+          "~anthropic/claude-sonnet-latest": {
+            "inputTokens": 62786,
+            "outputTokens": 12994,
+            "cacheReadInputTokens": 32586,
+            "cacheCreationInputTokens": 15327,
+            "webSearchRequests": 5,
+            "costUSD": 0.80086675,
+            "contextWindow": 200000,
+            "maxOutputTokens": 32000,
+            "canonicalModel": "~anthropic/claude-sonnet-latest",
+            "provider": "firstParty"
+          }
+        },
+        "citation_count": 15,
+        "report_written": false,
+        "context_message_breakdown": {
+          "toolCallTokens": 311,
+          "toolResultTokens": 8253,
+          "attachmentTokens": 165,
+          "assistantMessageTokens": 4045,
+          "userMessageTokens": 26,
+          "redirectedContextTokens": 0,
+          "unattributedTokens": 4086,
+          "toolCallsByType": [
+            {
+              "name": "WebSearch",
+              "callTokens": 189,
+              "resultTokens": 6344
+            },
+            {
+              "name": "mcp__research__search_knowledge",
+              "callTokens": 51,
+              "resultTokens": 830
+            },
+            {
+              "name": "mcp__research__load_knowledge_corpus",
+              "callTokens": 35,
+              "resultTokens": 784
+            },
+            {
+              "name": "mcp__research__list_knowledge_sources",
+              "callTokens": 36,
+              "resultTokens": 295
+            }
+          ],
+          "attachmentsByType": [
+            {
+              "name": "total_tokens_reminder",
+              "tokens": 92
+            },
+            {
+              "name": "budget_usd",
+              "tokens": 73
+            }
+          ]
+        },
+        "measurement_notes": []
+      },
+      {
+        "mode": "naive",
+        "sdk_version": "0.2.139",
+        "model": "sonnet",
+        "session_id": "811ce5dc-c2c9-4a00-93ff-0fe6ae3c7b3c",
+        "result_subtype": "success",
+        "task_success": true,
+        "sdk_success": true,
+        "artifact_success": true,
+        "query_results": 1,
+        "completion_retries": 0,
+        "steps": 3,
+        "total_step_input_tokens": 33526,
+        "total_tree_input_tokens": 57749,
+        "peak_step_input_tokens": 16238,
+        "final_context_tokens": 16238,
+        "loaded_mcp_tools": 0,
+        "tool_calls": 5,
+        "lead_tool_calls": 5,
+        "tool_names": {
+          "mcp__research__load_knowledge_corpus": 1,
+          "mcp__research__search_knowledge": 1,
+          "WebSearch": 1,
+          "WebFetch": 2
+        },
+        "tool_result_characters": 27119,
+        "lead_tool_result_characters": 27119,
+        "final_tool_call_tokens": 328,
+        "final_tool_result_tokens": 6949,
+        "distinct_mcp_tools_called": 2,
+        "compactions": 0,
+        "subagents_spawned": 0,
+        "estimated_cost_usd": 0.433366,
+        "result_usage": {
+          "input_tokens": 6,
+          "cache_creation_input_tokens": 12728,
+          "cache_read_input_tokens": 20792,
+          "output_tokens": 5200,
+          "output_tokens_details": {
+            "thinking_tokens": 657
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 12728
+          },
+          "inference_geo": "",
+          "iterations": [],
+          "speed": "standard"
+        },
+        "query_result_usages": [],
+        "model_usage": {
+          "~anthropic/claude-sonnet-latest": {
+            "inputTokens": 24229,
+            "outputTokens": 8491,
+            "cacheReadInputTokens": 20792,
+            "cacheCreationInputTokens": 12728,
+            "webSearchRequests": 1,
+            "costUSD": 0.433366,
+            "contextWindow": 200000,
+            "maxOutputTokens": 32000,
+            "canonicalModel": "~anthropic/claude-sonnet-latest",
+            "provider": "firstParty"
+          }
+        },
+        "citation_count": 9,
+        "report_written": false,
+        "context_message_breakdown": {
+          "toolCallTokens": 328,
+          "toolResultTokens": 6949,
+          "attachmentTokens": 125,
+          "assistantMessageTokens": 3902,
+          "userMessageTokens": 26,
+          "redirectedContextTokens": 0,
+          "unattributedTokens": 2132,
+          "toolCallsByType": [
+            {
+              "name": "WebFetch",
+              "callTokens": 197,
+              "resultTokens": 3553
+            },
+            {
+              "name": "WebSearch",
+              "callTokens": 47,
+              "resultTokens": 1781
+            },
+            {
+              "name": "mcp__research__search_knowledge",
+              "callTokens": 49,
+              "resultTokens": 831
+            },
+            {
+              "name": "mcp__research__load_knowledge_corpus",
+              "callTokens": 35,
+              "resultTokens": 784
+            }
+          ],
+          "attachmentsByType": [
+            {
+              "name": "total_tokens_reminder",
+              "tokens": 69
+            },
+            {
+              "name": "budget_usd",
+              "tokens": 56
+            }
+          ]
+        },
+        "measurement_notes": []
+      }
+    ],
+    "engineered": [
+      {
+        "mode": "engineered",
+        "sdk_version": "0.2.139",
+        "model": "sonnet",
+        "session_id": "c3c4c615-98b4-4dae-b560-40856d1f021f",
+        "result_subtype": "success",
+        "task_success": true,
+        "sdk_success": true,
+        "artifact_success": true,
+        "query_results": 1,
+        "completion_retries": 0,
+        "steps": 10,
+        "total_step_input_tokens": 205281,
+        "total_tree_input_tokens": 483488,
+        "peak_step_input_tokens": 32731,
+        "final_context_tokens": 32731,
+        "loaded_mcp_tools": 0,
+        "tool_calls": 33,
+        "lead_tool_calls": 13,
+        "tool_names": {
+          "Write": 5,
+          "mcp__research__search_knowledge": 6,
+          "Agent": 3,
+          "mcp__research__list_knowledge_sources": 1,
+          "WebFetch": 7,
+          "WebSearch": 8,
+          "Edit": 3
+        },
+        "tool_result_characters": 121992,
+        "lead_tool_result_characters": 22751,
+        "final_tool_call_tokens": 8613,
+        "final_tool_result_tokens": 5946,
+        "distinct_mcp_tools_called": 2,
+        "compactions": 0,
+        "subagents_spawned": 3,
+        "estimated_cost_usd": 2.3800295,
+        "result_usage": {
+          "input_tokens": 20,
+          "cache_creation_input_tokens": 27588,
+          "cache_read_input_tokens": 177673,
+          "output_tokens": 15385,
+          "output_tokens_details": {
+            "thinking_tokens": 1124
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 27588
+          },
+          "inference_geo": "",
+          "iterations": [],
+          "speed": "standard"
+        },
+        "query_result_usages": [
+          {
+            "input_tokens": 20,
+            "cache_creation_input_tokens": 27588,
+            "cache_read_input_tokens": 177673,
+            "output_tokens": 15385,
+            "output_tokens_details": {
+              "thinking_tokens": 1124
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 27588
+            },
+            "inference_geo": "",
+            "iterations": [],
+            "speed": "standard"
+          }
+        ],
+        "model_usage": {
+          "~anthropic/claude-sonnet-latest": {
+            "inputTokens": 148844,
+            "outputTokens": 37464,
+            "cacheReadInputTokens": 257794,
+            "cacheCreationInputTokens": 76850,
+            "webSearchRequests": 9,
+            "costUSD": 2.3800295,
+            "contextWindow": 200000,
+            "maxOutputTokens": 32000,
+            "canonicalModel": "~anthropic/claude-sonnet-latest",
+            "provider": "firstParty"
+          }
+        },
+        "citation_count": 11,
+        "report_written": true,
+        "context_message_breakdown": {
+          "toolCallTokens": 8613,
+          "toolResultTokens": 5946,
+          "attachmentTokens": 953,
+          "assistantMessageTokens": 2619,
+          "userMessageTokens": 26,
+          "redirectedContextTokens": 0,
+          "unattributedTokens": 5881,
+          "toolCallsByType": [
+            {
+              "name": "Agent",
+              "callTokens": 1509,
+              "resultTokens": 3861
+            },
+            {
+              "name": "Write",
+              "callTokens": 4661,
+              "resultTokens": 263
+            },
+            {
+              "name": "Edit",
+              "callTokens": 2333,
+              "resultTokens": 162
+            },
+            {
+              "name": "mcp__research__search_knowledge",
+              "callTokens": 110,
+              "resultTokens": 1660
+            }
+          ],
+          "attachmentsByType": [
+            {
+              "name": "agent_listing_delta",
+              "tokens": 519
+            },
+            {
+              "name": "total_tokens_reminder",
+              "tokens": 230
+            },
+            {
+              "name": "budget_usd",
+              "tokens": 204
+            }
+          ]
+        },
+        "measurement_notes": []
+      },
+      {
+        "mode": "engineered",
+        "sdk_version": "0.2.139",
+        "model": "sonnet",
+        "session_id": "fb70b3d3-33dd-47b2-9a9f-1f0bcf018dca",
+        "result_subtype": "error_max_budget_usd",
+        "task_success": true,
+        "sdk_success": false,
+        "artifact_success": true,
+        "query_results": 2,
+        "completion_retries": 1,
+        "steps": 18,
+        "total_step_input_tokens": 394734,
+        "total_tree_input_tokens": 1262013,
+        "peak_step_input_tokens": 34309,
+        "final_context_tokens": 34309,
+        "loaded_mcp_tools": 0,
+        "tool_calls": 31,
+        "lead_tool_calls": 22,
+        "tool_names": {
+          "Write": 6,
+          "mcp__research__search_knowledge": 3,
+          "Edit": 1,
+          "Agent": 3,
+          "WebSearch": 4,
+          "mcp__research__list_knowledge_sources": 1,
+          "Read": 9,
+          "WebFetch": 4
+        },
+        "tool_result_characters": 89934,
+        "lead_tool_result_characters": 19217,
+        "final_tool_call_tokens": 6226,
+        "final_tool_result_tokens": 5361,
+        "distinct_mcp_tools_called": 2,
+        "compactions": 0,
+        "subagents_spawned": 3,
+        "estimated_cost_usd": 4.704581750000001,
+        "result_usage": {
+          "input_tokens": 2,
+          "cache_creation_input_tokens": 320,
+          "cache_read_input_tokens": 26114,
+          "output_tokens": 4718,
+          "output_tokens_details": {
+            "thinking_tokens": 1199
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 320
+          },
+          "inference_geo": "",
+          "iterations": [],
+          "speed": "standard"
+        },
+        "query_result_usages": [
+          {
+            "input_tokens": 32,
+            "cache_creation_input_tokens": 20973,
+            "cache_read_input_tokens": 312984,
+            "output_tokens": 7893,
+            "output_tokens_details": {
+              "thinking_tokens": 1411
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 20973
+            },
+            "inference_geo": "",
+            "iterations": [],
+            "speed": "standard"
+          },
+          {
+            "input_tokens": 2,
+            "cache_creation_input_tokens": 320,
+            "cache_read_input_tokens": 26114,
+            "output_tokens": 4718,
+            "output_tokens_details": {
+              "thinking_tokens": 1199
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 320
+            },
+            "inference_geo": "",
+            "iterations": [],
+            "speed": "standard"
+          }
+        ],
+        "model_usage": {
+          "~anthropic/claude-sonnet-latest": {
+            "inputTokens": 447898,
+            "outputTokens": 51389,
+            "cacheReadInputTokens": 700496,
+            "cacheCreationInputTokens": 113619,
+            "webSearchRequests": 12,
+            "costUSD": 4.704581750000001,
+            "contextWindow": 200000,
+            "maxOutputTokens": 32000,
+            "canonicalModel": "~anthropic/claude-sonnet-latest",
+            "provider": "firstParty"
+          }
+        },
+        "citation_count": 5,
+        "report_written": true,
+        "context_message_breakdown": {
+          "toolCallTokens": 6226,
+          "toolResultTokens": 5361,
+          "attachmentTokens": 3640,
+          "assistantMessageTokens": 5496,
+          "userMessageTokens": 2784,
+          "redirectedContextTokens": 0,
+          "unattributedTokens": 5926,
+          "toolCallsByType": [
+            {
+              "name": "Write",
+              "callTokens": 3605,
+              "resultTokens": 316
+            },
+            {
+              "name": "Agent",
+              "callTokens": 1575,
+              "resultTokens": 996
+            },
+            {
+              "name": "Read",
+              "callTokens": 335,
+              "resultTokens": 2038
+            },
+            {
+              "name": "mcp__research__search_knowledge",
+              "callTokens": 102,
+              "resultTokens": 1662
+            },
+            {
+              "name": "Edit",
+              "callTokens": 573,
+              "resultTokens": 54
+            },
+            {
+              "name": "mcp__research__list_knowledge_sources",
+              "callTokens": 36,
+              "resultTokens": 295
+            }
+          ],
+          "attachmentsByType": [
+            {
+              "name": "queued_command",
+              "tokens": 2292
+            },
+            {
+              "name": "agent_listing_delta",
+              "tokens": 519
+            },
+            {
+              "name": "total_tokens_reminder",
+              "tokens": 437
+            },
+            {
+              "name": "budget_usd",
+              "tokens": 392
+            }
+          ]
+        },
+        "measurement_notes": []
+      },
+      {
+        "mode": "engineered",
+        "sdk_version": "0.2.139",
+        "model": "sonnet",
+        "session_id": "bbf85b92-e676-4690-8a66-6226bdefb2e8",
+        "result_subtype": "error_max_budget_usd",
+        "task_success": true,
+        "sdk_success": false,
+        "artifact_success": true,
+        "query_results": 1,
+        "completion_retries": 0,
+        "steps": 10,
+        "total_step_input_tokens": 195024,
+        "total_tree_input_tokens": 465606,
+        "peak_step_input_tokens": 30964,
+        "final_context_tokens": 30964,
+        "loaded_mcp_tools": 0,
+        "tool_calls": 27,
+        "lead_tool_calls": 11,
+        "tool_names": {
+          "Write": 5,
+          "mcp__research__search_knowledge": 4,
+          "Agent": 3,
+          "WebSearch": 6,
+          "mcp__research__list_knowledge_sources": 1,
+          "WebFetch": 6,
+          "Edit": 2
+        },
+        "tool_result_characters": 101377,
+        "lead_tool_result_characters": 28315,
+        "final_tool_call_tokens": 10133,
+        "final_tool_result_tokens": 7299,
+        "distinct_mcp_tools_called": 2,
+        "compactions": 0,
+        "subagents_spawned": 3,
+        "estimated_cost_usd": 2.7249644999999996,
+        "result_usage": {
+          "input_tokens": 18,
+          "cache_creation_input_tokens": 23224,
+          "cache_read_input_tokens": 140818,
+          "output_tokens": 10703,
+          "output_tokens_details": {
+            "thinking_tokens": 725
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 23224
+          },
+          "inference_geo": "",
+          "iterations": [],
+          "speed": "standard"
+        },
+        "query_result_usages": [
+          {
+            "input_tokens": 18,
+            "cache_creation_input_tokens": 23224,
+            "cache_read_input_tokens": 140818,
+            "output_tokens": 10703,
+            "output_tokens_details": {
+              "thinking_tokens": 725
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 23224
+            },
+            "inference_geo": "",
+            "iterations": [],
+            "speed": "standard"
+          }
+        ],
+        "model_usage": {
+          "~anthropic/claude-sonnet-latest": {
+            "inputTokens": 183588,
+            "outputTokens": 40235,
+            "cacheReadInputTokens": 181124,
+            "cacheCreationInputTokens": 100894,
+            "webSearchRequests": 8,
+            "costUSD": 2.7249644999999996,
+            "contextWindow": 200000,
+            "maxOutputTokens": 32000,
+            "canonicalModel": "~anthropic/claude-sonnet-latest",
+            "provider": "firstParty"
+          }
+        },
+        "citation_count": 11,
+        "report_written": true,
+        "context_message_breakdown": {
+          "toolCallTokens": 10133,
+          "toolResultTokens": 7299,
+          "attachmentTokens": 955,
+          "assistantMessageTokens": 1653,
+          "userMessageTokens": 26,
+          "redirectedContextTokens": 0,
+          "unattributedTokens": 7127,
+          "toolCallsByType": [
+            {
+              "name": "Agent",
+              "callTokens": 2043,
+              "resultTokens": 5779
+            },
+            {
+              "name": "Write",
+              "callTokens": 5995,
+              "resultTokens": 493
+            },
+            {
+              "name": "Edit",
+              "callTokens": 2041,
+              "resultTokens": 198
+            },
+            {
+              "name": "mcp__research__search_knowledge",
+              "callTokens": 54,
+              "resultTokens": 829
+            }
+          ],
+          "attachmentsByType": [
+            {
+              "name": "agent_listing_delta",
+              "tokens": 519
+            },
+            {
+              "name": "total_tokens_reminder",
+              "tokens": 230
+            },
+            {
+              "name": "budget_usd",
+              "tokens": 206
+            }
+          ]
+        },
+        "measurement_notes": []
+      }
+    ]
+  }
+}

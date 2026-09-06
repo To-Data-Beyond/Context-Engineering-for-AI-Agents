@@ -1,0 +1,35 @@
+{
+  "task": "Diagnose why the GitHub OAuth callback started failing after the Python runtime upgrade.",
+  "memory_top_k": 5,
+  "knowledge_top_k": 4,
+  "gold_memory_ids": ["M1", "M2", "M3"],
+  "gold_knowledge_ids": ["K1", "K2"],
+  "memory": [
+    {"id": "M1", "text": "The project runtime was upgraded to Python 3.12."},
+    {"id": "M2", "text": "The auth service uses OAuth 2.0 authorization code flow with PKCE."},
+    {"id": "M3", "text": "The registered GitHub callback is https://app.example.com/oauth/callback without a trailing slash."},
+    {"id": "M4", "text": "The project test runner is pytest."},
+    {"id": "M5", "text": "The user prefers aisle seats."},
+    {"id": "M6", "text": "A previous deployment failed because Redis was unavailable."},
+    {"id": "M7", "text": "The frontend uses a dark theme."},
+    {"id": "M8", "text": "Stale record: the project runtime is Python 3.10."},
+    {"id": "M9", "text": "Production runs PostgreSQL 16."},
+    {"id": "M10", "text": "The user dislikes spicy food."},
+    {"id": "M11", "text": "CI workers run on Linux."},
+    {"id": "M12", "text": "The service exports OpenTelemetry traces."}
+  ],
+  "knowledge": [
+    {"id": "K1", "text": "OAuth providers require the redirect URI in the authorization request to match the registered callback URI exactly."},
+    {"id": "K2", "text": "The runtime inspection shows the application now emits https://app.example.com/oauth/callback/ with a trailing slash."},
+    {"id": "K3", "text": "OAuth 1.0a signs requests with consumer secrets."},
+    {"id": "K4", "text": "Redis persistence supports RDB snapshots and AOF logs."},
+    {"id": "K5", "text": "PostgreSQL 16 adds query-planning improvements."},
+    {"id": "K6", "text": "Python pytest fixtures can use session scope."},
+    {"id": "K7", "text": "CSS media queries can detect dark color schemes."},
+    {"id": "K8", "text": "OpenTelemetry exporters batch spans before sending them."},
+    {"id": "K9", "text": "Git supports signed commits and protected branches."},
+    {"id": "K10", "text": "Stale OAuth note: wildcard redirect URIs are accepted by every provider."},
+    {"id": "K11", "text": "Docker Compose can define service health checks."},
+    {"id": "K12", "text": "SQLite supports full-text search through FTS5."}
+  ]
+}

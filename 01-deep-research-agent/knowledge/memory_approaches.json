@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "memgpt",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "url": "https://arxiv.org/abs/2310.08560",
+    "published": "2023-10-12",
+    "text": "MemGPT proposes virtual context management inspired by operating-system memory hierarchies. The system moves information between memory tiers so an agent can work beyond the model's fixed context window, and it evaluates the design on document analysis and multi-session chat. The trade-off is additional control logic for deciding what moves between fast in-context memory and slower external storage."
+  },
+  {
+    "source_id": "generative-agents",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "published": "2023-04-07",
+    "text": "The generative-agents architecture stores a natural-language record of experiences, retrieves memories dynamically, and synthesizes higher-level reflections used for planning. Its evaluation includes ablations of observation, planning, and reflection. This design offers rich episodic recall but adds retrieval scoring and reflection work that must be scheduled and evaluated."
+  },
+  {
+    "source_id": "langgraph-memory",
+    "title": "LangGraph Memory Overview",
+    "url": "https://docs.langchain.com/oss/python/langgraph/memory",
+    "published": "continuously updated",
+    "text": "LangGraph separates thread-scoped short-term memory from long-term data shared across threads. Long-term memories are application-defined JSON documents stored under namespaces, and may represent semantic facts, episodic experiences, or procedural instructions. Applications must choose what to store, when to write it, and how to retrieve it; there is no single memory policy that fits every agent."
+  },
+  {
+    "source_id": "rag",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "published": "2020-05-22",
+    "text": "Retrieval-augmented generation combines a parametric language model with retrieved non-parametric memory. The retriever selects a bounded set of passages for generation instead of placing the entire corpus in the prompt. Production systems gain updateable external knowledge but inherit retrieval-index quality, ranking, freshness, and citation-grounding concerns."
+  },
+  {
+    "source_id": "claude-sessions",
+    "title": "Claude Agent SDK: Work with sessions",
+    "url": "https://code.claude.com/docs/en/agent-sdk/sessions",
+    "published": "continuously updated",
+    "text": "Claude Agent SDK sessions persist prompts, tool calls, tool results, and responses so an execution can continue, resume by ID, or fork into a separate history. Sessions preserve conversational trajectory rather than application-curated long-term memory, and session forking does not isolate filesystem changes."
+  }
+]
