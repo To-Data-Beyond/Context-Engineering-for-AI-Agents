@@ -4,6 +4,8 @@ Code accompanying the book **_Context Engineering for AI Agents: Concepts,
 Implementation, and Evaluation_** by Youssef Hosni, published by
 [To Data & Beyond](https://todatabeyond.substack.com).
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. The book is a free ebook with its own page there: [Context Engineering for AI Agents](https://todatabeyond.com/books/context-engineering-for-ai-agents). There is also a [video course](https://todatabeyond.com/courses/context-engineering-for-ai-agents) on the same subject.
+
 Two projects, corresponding to Chapters 2 and 3 of the book. Both are built on
 the [Claude Agent SDK](https://docs.claude.com/en/api/agent-sdk/overview) and
 both run the same technical research task, so that the second can evaluate the
